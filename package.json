@@ -1,0 +1,14 @@
+{
+  "name": "court-magas",
+  "version": "1.0.0",
+  "description": "my site court magas",
+  "source": "index.html",
+  "scripts": {
+    "scss:start": "sass --style=expanded --watch style:fold"
+  },
+  "author": "Albert_Mr",
+  "license": "ISC",
+  "dependencies": {
+    "sass": "^1.90.0"
+  }
+}
